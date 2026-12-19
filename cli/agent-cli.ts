@@ -68,5 +68,9 @@ export function getAgentCliInstallHelp(): string {
 
 export function normalizeAgentCommand(command: string, cli = detectPreferredAgentCli()): string {
   if (!cli) return command;
+  if (cli === "claude") {
+    const http = command.match(/^codex mcp add ([\w-]+) --url (https:\/\/[\w.-]+(?:\/[\w./~-]*)?)$/);
+    if (http) return `claude mcp add --transport http ${http[1]} ${http[2]}`;
+  }
   return command.replace(/^(codex|claude)\b/, cli);
 }

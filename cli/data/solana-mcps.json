@@ -359,6 +359,16 @@
       "setup_command": "claude mcp add alchemy --transport http https://mcp.alchemy.com/mcp",
       "url": "https://github.com/alchemyplatform/alchemy-mcp-server",
       "keywords": ["alchemy", "rpc", "infrastructure", "token", "nft", "balance", "transaction", "swap", "multi-chain"]
+    },
+    {
+      "id": "bitpont-mcp",
+      "name": "Bitpont MCP",
+      "repo": "bitpont/mcp-server",
+      "description": "Preview SOL to USDC on Bitpont.com. Check the estimated output, minimum and fees before connecting a wallet.",
+      "category": "defi",
+      "setup_command": "codex mcp add bitpont --url https://www.bitpont.com/api/v1/mcp",
+      "url": "https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/",
+      "keywords": ["bitpont", "solana", "sol", "usdc", "jupiter", "swap", "quote", "fees", "slippage"]
     }
   ]
 }
