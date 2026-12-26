@@ -2,7 +2,7 @@
 
 ## What This Is
 
-Skills and knowledge base to ship on Solana — Idea to Launch. 33 journey skills, 106 repos, 79 ecosystem skills, 36 MCP servers.
+Skills and knowledge base to ship on Solana — Idea to Launch. 33 journey skills, 106 repos, 79 ecosystem skills, 37 MCP servers.
 
 ## Install
 
@@ -75,7 +75,7 @@ Skills live in `skills/<phase>/<skill-name>/`. To add a new skill, create a fold
 |---------|-------|------|
 | Repos | 81 | `cli/data/clonable-repos.json` |
 | Skills | 79 | `cli/data/solana-skills.json` |
-| MCPs | 53 | `cli/data/solana-mcps.json` |
+| MCPs | 37 | `cli/data/solana-mcps.json` |
 
 ## File Map
 
@@ -88,7 +88,7 @@ cli/
   data/
     clonable-repos.json     106 repos (Solana official, SendAI, Metaplex, DeFi, etc.)
     solana-skills.json      79 skills (15 official + 64 community)
-    solana-mcps.json        36 MCP servers
+    solana-mcps.json        37 MCP servers
 skills/
   SKILL_ROUTER.md           Shared routing table — AI auto-corrects wrong skill
   idea/                     Discovery & planning skills (7 skills, includes solana-beginner, learn)

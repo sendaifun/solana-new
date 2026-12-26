@@ -598,8 +598,8 @@
     {
       "slug": "carbium-skill",
       "title": "Carbium Skill",
-      "description": "AI coding skill for Carbium bare-metal Solana infrastructure \u2014 RPC, gRPC full-block streaming, DEX aggregation via CQ1, gasless swaps, MEV-protected execution.",
-      "url": "https://github.com/sendaifun/skills/tree/main/skills/carbium",
+      "description": "AI coding skill for Carbium: Solana RPC, DAS, WebSocket, Yellowstone gRPC, webhooks, and the Quote API and router.",
+      "url": "https://github.com/carbium-sh/skills/tree/v0.1.28",
       "category": {
         "labelKey": "infrastructure"
       }
