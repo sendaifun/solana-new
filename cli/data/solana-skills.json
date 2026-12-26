@@ -599,7 +599,7 @@
       "slug": "carbium-skill",
       "title": "Carbium Skill",
       "description": "AI coding skill for Carbium: Solana RPC, DAS, WebSocket, Yellowstone gRPC, webhooks, and the Quote API and router.",
-      "url": "https://github.com/carbium-sh/skills/tree/v0.1.17",
+      "url": "https://github.com/carbium-sh/skills/tree/v0.1.28",
       "category": {
         "labelKey": "infrastructure"
       }
